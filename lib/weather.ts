@@ -22,6 +22,7 @@ export interface ForecastData {
   description: string
 }
 
+
 const BASE_URL = 'https://api.openweathermap.org/data/2.5'
 
 // 🔑 Demo API Key - Replace this line with your own key when ready
